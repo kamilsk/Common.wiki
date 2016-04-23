@@ -1,4 +1,4 @@
-# Common codebase documentation
+# Documentation
 
 ## [[Tips and tricks|Tips-and-tricks]]
 
